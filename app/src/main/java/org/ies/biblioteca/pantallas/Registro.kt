@@ -43,6 +43,7 @@ import androidx.compose.ui.tooling.preview.Devices
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import org.ies.biblioteca.R
+import org.ies.biblioteca.ui.theme.Amarillo
 import org.ies.biblioteca.ui.theme.Negro
 import org.ies.biblioteca.ui.theme.Rojo
 
@@ -85,7 +86,7 @@ fun RegistroSesion(modifier: Modifier = Modifier) {
             TextField(
                 modifier = Modifier
                     .padding(0.dp, 20.dp, 0.dp, 20.dp)
-                    .border(2.dp, color = Color.Cyan)
+                    .border(2.dp, color = Amarillo)
                     .fillMaxWidth(),
                 value = nombre,
                 onValueChange = { newText -> nombre = newText },
@@ -95,7 +96,7 @@ fun RegistroSesion(modifier: Modifier = Modifier) {
             var passwordVisible by remember { mutableStateOf(false) }
             TextField(
                 modifier = Modifier
-                    .border(2.dp, color = Color.Cyan)
+                    .border(2.dp, color = Amarillo)
                     .fillMaxWidth(),
                 value = password,
                 onValueChange = { newPassword -> password = newPassword },
@@ -114,7 +115,7 @@ fun RegistroSesion(modifier: Modifier = Modifier) {
             TextField(
                 modifier = Modifier
                     .padding(0.dp, 20.dp, 0.dp, 20.dp)
-                    .border(2.dp, color = Color.Cyan)
+                    .border(2.dp, color = Amarillo)
                     .fillMaxWidth(),
                 value = password2,
                 onValueChange = { newPassword2 -> password2 = newPassword2 },
@@ -140,27 +141,13 @@ fun RegistroSesion(modifier: Modifier = Modifier) {
                     },
                     colors = ButtonColors(
                         containerColor = Negro,
-                        contentColor = Rojo,
+                        contentColor = Amarillo,
                         disabledContentColor = Color.Gray,
                         disabledContainerColor = Color.Black
                     ),
                     shape = RoundedCornerShape(40)
                 ) {
                     Text("Registrate")
-                }
-                Button(
-                    modifier = Modifier.padding(20.dp), onClick = {
-
-                    },
-                    colors = ButtonColors(
-                        containerColor = Negro,
-                        contentColor = Rojo,
-                        disabledContentColor = Color.Gray,
-                        disabledContainerColor = Color.Black
-                    ),
-                    shape = RoundedCornerShape(40)
-                ) {
-                    Text("Inicio")
                 }
             }
         }

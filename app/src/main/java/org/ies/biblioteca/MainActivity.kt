@@ -33,7 +33,7 @@ class MainActivity : ComponentActivity() {
         }
     }
 }
-
+//CAMBIAR ENTRE UNO Y OTRO PARA VER EL PREVIEW DE AMBOS
 @Composable
 fun Greeting(name: String, modifier: Modifier = Modifier) {
     InicioSesion()
@@ -45,6 +45,6 @@ fun Greeting(name: String, modifier: Modifier = Modifier) {
 @Composable
 fun GreetingPreview() {
     BibliotecaTheme() {
-        Greeting("Android")
+        Greeting("Biblioteca")
     }
 }

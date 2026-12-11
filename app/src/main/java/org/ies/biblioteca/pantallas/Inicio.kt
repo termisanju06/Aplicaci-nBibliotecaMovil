@@ -48,6 +48,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import org.ies.biblioteca.ui.theme.Negro
 import org.ies.biblioteca.ui.theme.Rojo
+import org.ies.biblioteca.ui.theme.Amarillo
 import org.ies.biblioteca.ui.theme.Rojooscuro
 
 @Composable
@@ -80,7 +81,7 @@ fun InicioSesion(modifier: Modifier = Modifier) {
             TextField(
                 modifier = Modifier
                     .padding(0.dp, 20.dp, 0.dp, 20.dp)
-                    .border(2.dp, color = Color.Cyan)
+                    .border(2.dp, color = Amarillo)
                     .fillMaxWidth(),
                 value = nombre,
                 onValueChange = { newText -> nombre = newText },
@@ -90,7 +91,7 @@ fun InicioSesion(modifier: Modifier = Modifier) {
             var passwordVisible by remember { mutableStateOf(false) }
             TextField(
                 modifier = Modifier
-                    .border(2.dp, color = Color.Cyan)
+                    .border(2.dp, color = Amarillo)
                     .fillMaxWidth(),
                 value = password,
                 onValueChange = { newPassword -> password = newPassword },
@@ -116,7 +117,7 @@ fun InicioSesion(modifier: Modifier = Modifier) {
                     },
                     colors = ButtonColors(
                         containerColor = Negro,
-                        contentColor = Rojo,
+                        contentColor = Amarillo,
                         disabledContentColor = Color.Gray,
                         disabledContainerColor = Color.Black
                     ),
@@ -130,7 +131,7 @@ fun InicioSesion(modifier: Modifier = Modifier) {
                     },
                     colors = ButtonColors(
                         containerColor = Negro,
-                        contentColor = Rojo,
+                        contentColor = Amarillo,
                         disabledContentColor = Color.Gray,
                         disabledContainerColor = Color.Black
                     ),
